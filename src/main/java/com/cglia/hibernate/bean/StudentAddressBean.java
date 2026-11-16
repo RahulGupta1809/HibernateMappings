@@ -15,7 +15,6 @@ public class StudentAddressBean {
 	@Id
 	@Column(name = "addressId", unique = true, nullable = false)
 	private int addressId;
-
 	@Column(name = "city")
 	private String city;
 	@Column(name = "state")
